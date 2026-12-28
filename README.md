@@ -112,3 +112,124 @@ Contact:Create a ticket at https://discord.gg/kQhgWpKfc
 ⸻
 
 By using PrivacyGuard you acknowledge that you have had the opportunity to review this Privacy Policy.
+
+
+Terms of Service – PrivacyGuard
+
+Last updated: 28 December 2026
+
+1. Acceptance of Terms
+
+By inviting, accessing or using PrivacyGuard (“the Bot”), you agree to these Terms of Service.
+
+If you do not agree with these terms, you should stop using the Bot.
+
+2. Description of Service
+
+PrivacyGuard is a Discord security and moderation bot designed to help server owners and administrators protect their communities.
+
+Features may include:
+
+* Automated moderation.
+* Server security monitoring.
+* Anti-spam protection.
+* Suspicious activity detection.
+* Moderation tools.
+* Security notifications and logging.
+* Server protection configurations.
+
+Features may change, be added or removed over time.
+
+3. Acceptable Use
+
+You agree not to:
+
+* Use the Bot to harass, threaten or target individuals.
+* Attempt to exploit, disrupt or damage the Bot.
+* Reverse engineer or abuse the service.
+* Use the Bot for unlawful activities.
+* Intentionally bypass security restrictions.
+* Use the Bot to collect information unlawfully.
+* Abuse moderation features against other users.
+
+4. Server Administrator Responsibilities
+
+Server owners and administrators are responsible for:
+
+* Configuring the Bot appropriately.
+* Setting suitable moderation permissions.
+* Ensuring moderation actions are fair.
+* Following Discord’s Terms of Service and Community Guidelines.
+* Ensuring their use of the Bot complies with applicable laws.
+
+PrivacyGuard does not guarantee that every harmful message, account or security threat will be detected.
+
+5. Availability and Reliability
+
+We aim to keep PrivacyGuard operational and reliable.
+
+However, we do not guarantee uninterrupted availability.
+
+The Bot may occasionally experience:
+
+* Maintenance.
+* Technical difficulties.
+* Downtime.
+* Feature changes.
+* Temporary service interruptions.
+
+6. Limitation of Liability
+
+To the extent permitted by applicable law, PrivacyGuard and its developers are not responsible for:
+
+* Server damage caused by incorrect configuration.
+* Missed moderation events.
+* Discord platform outages.
+* Loss of server data.
+* Actions taken by server administrators.
+* Misuse of the Bot by third parties.
+
+Nothing in these terms excludes liability that cannot legally be excluded.
+
+7. Suspension and Termination
+
+We reserve the right to restrict or discontinue access to PrivacyGuard where necessary, particularly in cases involving abuse, security threats or violations of these Terms.
+
+Server administrators may remove the Bot from their servers at any time.
+
+8. Intellectual Property
+
+PrivacyGuard, including its branding, original code and associated materials, belongs to its respective developers unless otherwise stated.
+
+You may not copy, redistribute or commercially exploit protected materials without appropriate permission.
+
+9. Third-Party Services
+
+PrivacyGuard operates through Discord.
+
+Your use of Discord remains subject to Discord’s own Terms of Service, policies and guidelines.
+
+We are not responsible for changes or interruptions to third-party platforms.
+
+10. Changes to These Terms
+
+We may update these Terms of Service when necessary.
+
+Updated terms will be published at the official Terms of Service URL.
+
+Continued use of the Bot after changes take effect constitutes acceptance where permitted by applicable law.
+
+11. Governing Law
+
+These Terms are governed by the laws applicable in Northern Ireland, subject to any mandatory consumer protections that apply.
+
+12. Contact Information
+
+For questions, support or concerns regarding these Terms, contact:
+
+Developer: PrivacyGuard Team
+
+
+⸻
+
+By using PrivacyGuard, you acknowledge that you have read and understood these Terms of Service.
